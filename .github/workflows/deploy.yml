@@ -48,11 +48,11 @@ jobs:
       run:
         shell: pwsh
     steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+    - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd
       with:
         ref: ${{ github.sha }}
         persist-credentials: false
-    - uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd
+    - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e
       with:
         terraform_version: 1.13.0
         terraform_wrapper: false
@@ -90,11 +90,11 @@ jobs:
       STATE_CONTAINER: ${{ vars.STATE_CONTAINER }}
       TF_SECRET_JSON: ${{ secrets.TF_SECRET_JSON || '{}' }}
     steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+    - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd
       with:
         ref: ${{ github.sha }}
         persist-credentials: false
-    - uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd
+    - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e
       with:
         terraform_version: 1.13.0
         terraform_wrapper: false
@@ -148,11 +148,11 @@ jobs:
       STATE_CONTAINER: ${{ vars.STATE_CONTAINER }}
       TF_SECRET_JSON: ${{ secrets.TF_SECRET_JSON || '{}' }}
     steps:
-    - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+    - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd
       with:
         ref: ${{ github.sha }}
         persist-credentials: false
-    - uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd
+    - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e
       with:
         terraform_version: 1.13.0
         terraform_wrapper: false
