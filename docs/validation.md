@@ -1,5 +1,7 @@
 # Compute collection validation
 
+The [11-service and Windows CI run](https://github.com/dotman01k/azure-automated-pipeline/actions/runs/40068695949) passed for `a238a44`, including the change that split the Azure DevOps pipeline into separate Init, Validate, Plan, and Apply stages. That run predates the Node.js 24 action pin update and did not deploy Azure resources.
+
 The CI matrix now runs all eleven service folders, including Storage. Each job performs shared Python tests, PowerShell syntax parsing, recursive Terraform formatting, provider validation for its module and two environment roots, module mock plans, and the PowerShell validate entry point against both roots. Dependency versions and lock files are committed.
 
 ## Recorded collection result
